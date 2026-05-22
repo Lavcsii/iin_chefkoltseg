@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane maxHeight="-Infinity"
+      maxWidth="-Infinity"
+      minHeight="-Infinity"
+      minWidth="-Infinity"
+      prefHeight="498.0"
+      prefWidth="675.0"
+      xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.ChefController">
+
+   <children>
+
+      <TableView fx:id="tableExpenses"
+                 layoutX="36.0"
+                 layoutY="14.0"
+                 prefHeight="200.0"
+                 prefWidth="607.0">
+
+         <columns>
+
+            <TableColumn fx:id="colId"
+                         prefWidth="50.0"
+                         text="Id" />
+
+            <TableColumn fx:id="colChefName"
+                         prefWidth="100.0"
+                         text="ChefName" />
+
+            <TableColumn fx:id="colDate"
+                         prefWidth="90.0"
+                         text="Datum" />
+
+            <TableColumn fx:id="colCategory"
+                         prefWidth="100.0"
+                         text="Kategoria" />
+
+            <TableColumn fx:id="colAmount"
+                         prefWidth="80.0"
+                         text="Osszeg" />
+
+            <TableColumn fx:id="colNote"
+                         prefWidth="170.0"
+                         text="Megjegyzes" />
+
+         </columns>
+
+      </TableView>
+
+      <Label layoutX="36.0"
+             layoutY="241.0"
+             text="Séf neve:" />
+
+      <Label layoutX="36.0"
+             layoutY="278.0"
+             text="Dátum:" />
+
+      <Label layoutX="36.0"
+             layoutY="312.0"
+             text="Kategória:" />
+
+      <Label layoutX="36.0"
+             layoutY="351.0"
+             text="Összeg:" />
+
+      <Label layoutX="36.0"
+             layoutY="386.0"
+             text="Megjegyzés:" />
+
+      <TextField fx:id="txtChefName"
+                 layoutX="129.0"
+                 layoutY="237.0" />
+
+      <DatePicker fx:id="dpDate"
+                  layoutX="129.0"
+                  layoutY="274.0"
+                  prefWidth="170.0" />
+
+      <ComboBox fx:id="cbCategory"
+                layoutX="129.0"
+                layoutY="308.0"
+                prefWidth="170.0" />
+
+      <TextField fx:id="txtAmount"
+                 layoutX="129.0"
+                 layoutY="347.0" />
+
+      <TextArea fx:id="txtNote"
+                layoutX="129.0"
+                layoutY="382.0"
+                prefHeight="101.0"
+                prefWidth="526.0" />
+
+      <Button fx:id="btnAdd"
+              layoutX="498.0"
+              layoutY="303.0"
+              mnemonicParsing="false"
+              prefHeight="51.0"
+              prefWidth="135.0"
+              text="Hozzáadás"
+              onAction="#handleAddExpense" />
+
+   </children>
+
+</Pane>
